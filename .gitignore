@@ -58,3 +58,10 @@ report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
 uploads/
 
 iac-cost-analyzer/
+
+# Test files
+TESTING-GUIDE.md
+debug-multipart.html
+test-*.txt
+test-*.js
+test-*.html
